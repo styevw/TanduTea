@@ -5,18 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tandu Tea - Kesegaran dalam Setiap Tegukan</title>
     
-    <!-- Tailwind CSS CDN -->
+
     <script src="https://cdn.tailwindcss.com"></script>
     
-    <!-- Google Fonts: Inter & Playfair Display -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     
-    <!-- Link ke File CSS Eksternal -->
+
     <link rel="stylesheet" href="style.css">
 
-    <!-- Konfigurasi Kustom Tailwind -->
     <script>
         tailwind.config = {
             theme: {
@@ -53,27 +52,27 @@
 </head>
 <body class="bg-yellow-50 text-gray-800 antialiased">
 
-    <!-- Header dan Navigasi -->
+
     <header class="bg-white/80 backdrop-blur-sm shadow-md sticky top-0 z-50 transition-all duration-300">
         <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <!-- Logo dan Nama Brand -->
+  
             <a href="index.html" class="flex items-center space-x-3">
                 <img src="img/logo.jpg" alt="Logo Tandu Tea" class="w-25 h-12">
             </a>
-            <!-- Menu Navigasi Desktop -->
+        
             <ul class="hidden md:flex items-center space-x-8">
                 <li><a href="index.html" class="nav-link text-lg text-gray-600 hover:text-yellow-600 transition duration-300 pb-1 active">Utama</a></li>
                 <li><a href="produk.html" class="nav-link text-lg text-gray-600 hover:text-yellow-600 transition duration-300 pb-1">Produk</a></li>
                 <li><a href="kontak.html" class="nav-link text-lg text-gray-600 hover:text-yellow-600 transition-duration-300 pb-1">Kontak</a></li>
             </ul>
-             <!-- Tombol Menu Mobile -->
+    
             <div class="md:hidden">
                 <button id="mobile-menu-button" class="text-gray-800 hover:text-yellow-600 focus:outline-none">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
                 </button>
             </div>
         </nav>
-        <!-- Menu Mobile Dropdown -->
+   
         <div id="mobile-menu" class="hidden md:hidden bg-white absolute w-full left-0 shadow-lg border-t border-gray-200">
             <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
                 <a href="index.html" class="block text-center rounded-md px-3 py-2 text-base font-medium text-gray-700 bg-yellow-100 text-yellow-800">Utama</a>
@@ -83,9 +82,9 @@
         </div>
     </header>
 
-    <!-- Konten Utama -->
+
     <main>
-        <!-- Hero Section -->
+      
         <section class="container mx-auto px-6 py-16 md:py-24">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                 <div class="text-center md:text-left">
@@ -103,7 +102,7 @@
             </div>
         </section>
 
-        <!-- Tentang Kami -->
+    
         <section class="bg-white py-20">
             <div class="container mx-auto px-6">
                  <div class="max-w-6xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden md:flex">
@@ -123,7 +122,7 @@ Dan sekarang Alhamdulillah banyak anak-anak yang berdomisili di Sorowako maupun 
             </div>
         </section>
 
-        <!-- Menu Favorit -->
+   
         <section class="py-20">
             <div class="container mx-auto px-6">
                 <div class="text-center mb-16">
@@ -131,7 +130,7 @@ Dan sekarang Alhamdulillah banyak anak-anak yang berdomisili di Sorowako maupun 
                     <p class="text-lg text-gray-600 mt-2">Cicipi beberapa menu yang paling disukai</p>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Thai Tea -->
+                
                     <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                         <div class="relative">
                             <img src="img/thaitea.jpg" alt="Thai Tea" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -142,7 +141,7 @@ Dan sekarang Alhamdulillah banyak anak-anak yang berdomisili di Sorowako maupun 
                             <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 10.000</p>
                         </div>
                     </div>
-                     <!-- Brown Sugar Boba Milk -->
+                     
                     <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                         <div class="relative">
                             <img src="img/brownsugar.jpg" alt="Brown Sugar Boba Milk" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -153,7 +152,7 @@ Dan sekarang Alhamdulillah banyak anak-anak yang berdomisili di Sorowako maupun 
                             <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 15.000</p>
                         </div>
                     </div>
-                     <!-- Alpucok Oreo -->
+                 
                     <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                         <img src="img/alpucokoreo.jpg" alt="Alpucok Oreo" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                         <div class="p-6 flex flex-col flex-grow">
@@ -173,7 +172,7 @@ Dan sekarang Alhamdulillah banyak anak-anak yang berdomisili di Sorowako maupun 
 
     </main>
 
-    <!-- Footer -->
+
     <footer class="bg-white mt-16 border-t border-gray-200">
         <div class="container mx-auto px-6 py-8">
              <div class="flex justify-center mb-6 space-x-6">

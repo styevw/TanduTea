@@ -5,18 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu Kami - Tandu Tea</title>
     
-    <!-- Tailwind CSS CDN -->
+ 
     <script src="https://cdn.tailwindcss.com"></script>
     
-    <!-- Google Fonts: Inter & Playfair Display -->
+   
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     
-    <!-- Link ke File CSS Eksternal -->
+    
     <link rel="stylesheet" href="style.css">
 
-    <!-- Konfigurasi Kustom Tailwind -->
+  
     <script>
         tailwind.config = {
             theme: {
@@ -39,27 +39,27 @@
 </head>
 <body class="bg-gray-50 text-gray-800 antialiased">
 
-    <!-- Header dan Navigasi -->
+
     <header class="bg-white/80 backdrop-blur-sm shadow-md sticky top-0 z-50 transition-all duration-300">
         <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <!-- Logo dan Nama Brand -->
+  
             <a href="index.html" class="flex items-center space-x-3">
                 <img src="img/logo.jpg" alt="Logo Tandu Tea" class="w-25 h-12">
             </a>
-            <!-- Menu Navigasi Desktop -->
+       
             <ul class="hidden md:flex items-center space-x-8">
                 <li><a href="index.html" class="nav-link text-lg text-gray-600 hover:text-yellow-600 transition duration-300 pb-1">Utama</a></li>
                 <li><a href="produk.html" class="nav-link text-lg text-gray-600 hover:text-yellow-600 transition duration-300 pb-1 active">Produk</a></li>
                 <li><a href="kontak.html" class="nav-link text-lg text-gray-600 hover:text-yellow-600 transition duration-300 pb-1">Kontak</a></li>
             </ul>
-             <!-- Tombol Menu Mobile -->
+       
             <div class="md:hidden">
                 <button id="mobile-menu-button" class="text-gray-800 hover:text-yellow-600 focus:outline-none">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
                 </button>
             </div>
         </nav>
-        <!-- Menu Mobile Dropdown -->
+      
         <div id="mobile-menu" class="hidden md:hidden bg-white absolute w-full left-0 shadow-lg border-t border-gray-200">
             <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
                 <a href="index.html" class="block text-center rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-yellow-500 hover:text-white transition duration-300">Utama</a>
@@ -69,18 +69,18 @@
         </div>
     </header>
 
-    <!-- Konten Utama -->
+  
     <main class="container mx-auto px-6 py-12">
         <div class="text-center mb-16">
             <h1 class="text-5xl md:text-6xl font-display font-bold text-gray-900">Menu Andalan Kami</h1>
             <p class="text-xl text-gray-600 mt-3">Menyajikan kesegaran teh pilihan untuk Anda</p>
         </div>
 
-        <!-- Kategori Varian Rasa -->
+      
         <div class="mt-12">
             <h2 class="text-4xl font-display font-bold text-center text-gray-800 border-b-2 border-yellow-500 pb-4 mb-12">Varian Rasa</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Thai Tea -->
+        
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/thaitea.jpg" alt="Thai Tea" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -96,7 +96,7 @@
                     </div>
                 </div>
 
-                <!-- Lemon Tea -->
+          
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/lemonlecy.jpg" alt="Lemon Tea" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -108,7 +108,7 @@
                     </div>
                 </div>
 
-                <!-- Lecy Tea -->
+           
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/lemonlecy.jpg" alt="Lecy Tea" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -120,7 +120,7 @@
                     </div>
                 </div>
 
-                <!-- Milo -->
+     
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/milo.jpg" alt="Milo" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -132,7 +132,7 @@
                     </div>
                 </div>
                 
-                <!-- Cokelat -->
+           
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/coklat.jpg" alt="Cokelat" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -144,7 +144,7 @@
                     </div>
                 </div>
                 
-                <!-- Vanilla -->
+             
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/vanilla.jpg" alt="Vanilla" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -156,7 +156,6 @@
                     </div>
                 </div>
 
-                <!-- Milk Tea -->
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/milktea.jpg" alt="Milk Tea" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -168,7 +167,7 @@
                     </div>
                 </div>
 
-                <!-- Red Velvet -->
+             
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/redvelvet.jpg" alt="Red Velvet" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -180,7 +179,7 @@
                     </div>
                 </div>
 
-                <!-- Green Tea -->
+              
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/greentea.jpg" alt="Green Tea" class="w-full h-56 object-cover bg-gray-200 group-hover:scale-110 transition-transform duration-300">
@@ -192,7 +191,7 @@
                     </div>
                 </div>
 
-                <!-- Milo Tea -->
+ 
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/milotea.jpg" alt="Milo Tea" class="w-full h-56 object-cover bg-gray-200 group-hover:scale-110 transition-transform duration-300">
@@ -204,7 +203,7 @@
                     </div>
                 </div>
 
-                <!-- Varian Oreo -->
+      
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/varianoreo.jpg" alt="Varian Oreo" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -216,7 +215,7 @@
                     </div>
                 </div>
 
-                <!-- Tiramisu -->
+   
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/tiramisu.jpg" alt="Tiramisu" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -228,7 +227,7 @@
                     </div>
                 </div>
 
-                <!-- Vanilla Ice Coffee -->
+    
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/vanillaicekopi.jpg" alt="Vanilla Ice Coffee" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -240,7 +239,7 @@
                     </div>
                 </div>
 
-                <!-- Manggo Jelly -->
+       
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/mangojely.jpg" alt="Manggo Jelly" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -252,7 +251,7 @@
                     </div>
                 </div>
 
-                <!-- Lecy Cemara -->
+             
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/lecycemara.png" alt="Lecy Cemara" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -264,7 +263,7 @@
                     </div>
                 </div>
 
-                <!-- Peach Jelly -->
+           
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/peachjelly.jpg" alt="Peach Jelly" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -276,7 +275,7 @@
                     </div>
                 </div>
 
-                <!-- Brown Sugar Boba Milk -->
+         
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/brownsugar.jpg" alt="Brown Sugar Boba Milk" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -288,7 +287,7 @@
                     </div>
                 </div>
 
-                <!-- Matcha Latte -->
+                
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/matchalatte.jpg" alt="Matcha Latte" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -300,7 +299,7 @@
                     </div>
                 </div>
 
-                <!-- Cappucino -->
+          
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/cappucino.jpg" alt="Cappucino" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -312,7 +311,6 @@
                     </div>
                 </div>
 
-                <!-- Dark Coklat -->
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/darkcoklat.jpg" alt="Dark Coklat" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -324,7 +322,7 @@
                     </div>
                 </div>
                 
-                <!-- Dalgona Coffee -->
+       
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/dalgona.jpg" alt="Dalgona Coffee" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -336,7 +334,7 @@
                     </div>
                 </div>
 
-                <!-- Taro -->
+ 
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/taro.jpg" alt="Taro" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -348,7 +346,6 @@
                     </div>
                 </div>
 
-                <!-- Kopi Gula Aren -->
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/kopigularen.jpg" alt="Kopi Gula Aren" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -360,7 +357,7 @@
                     </div>
                 </div>
 
-                <!-- Lotus Milk -->
+
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <div class="relative">
                         <img src="img/lotusmilk.jpg" alt="Lotus Milk" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
@@ -374,11 +371,11 @@
             </div>
         </div>
 
-        <!-- Kategori Varian Buah -->
+  
         <div class="mt-20">
             <h2 class="text-4xl font-display font-bold text-center text-gray-800 border-b-2 border-yellow-500 pb-4 mb-12">Varian Buah</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Alpucok Original -->
+       
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/alpucokori.jpg" alt="Alpucok Original" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -387,7 +384,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 15.000</p>
                     </div>
                 </div>
-                <!-- Alpucok Oreo -->
+      
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/alpucokoreo.jpg" alt="Alpucok Oreo" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -396,7 +393,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 18.000</p>
                     </div>
                 </div>
-                <!-- Alpucok Milo -->
+           
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/alpucokmilo.jpg" alt="Alpucok Milo" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -405,7 +402,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 18.000</p>
                     </div>
                 </div>
-                <!-- Alpucok Keju -->
+           
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/alpucokeju.jpg" alt="Alpucok Keju" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -414,7 +411,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 18.000</p>
                     </div>
                 </div>
-                <!-- Mangga Milk -->
+         
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/manggamilk.jpg" alt="Mangga Milk" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -423,7 +420,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 15.000</p>
                     </div>
                 </div>
-                <!-- Naga Milk -->
+            
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/nagamilk.jpg" alt="Naga Milk" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -435,11 +432,11 @@
             </div>
         </div>
 
-         <!-- Kategori Varian Moctail -->
+   
         <div class="mt-20">
             <h2 class="text-4xl font-display font-bold text-center text-gray-800 border-b-2 border-yellow-500 pb-4 mb-12">Varian Moctail</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
-                 <!-- Blue Lagon -->
+            
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/bluelagon.jpg" alt="Blue Lagon" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -448,7 +445,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 13.000</p>
                     </div>
                 </div>
-                 <!-- Manggo Squash -->
+               
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/mangosquash.jpg" alt="Manggo Squash" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -457,7 +454,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 13.000</p>
                     </div>
                 </div>
-                 <!-- Strawberry Squash -->
+           
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/stroberysquash.jpg" alt="Strawberry Squash" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -466,7 +463,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 13.000</p>
                     </div>
                 </div>
-                 <!-- Mojito Mint -->
+              
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/mojitomint.jpg" alt="Mojito Mint" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -475,7 +472,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 13.000</p>
                     </div>
                 </div>
-                 <!-- Passion Tea -->
+          
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/passiontea.jpg" alt="Passion Tea" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -487,11 +484,11 @@
             </div>
         </div>
 
-        <!-- Kategori Alpukat Serut -->
+
         <div class="mt-20">
             <h2 class="text-4xl font-display font-bold text-center text-gray-800 border-b-2 border-yellow-500 pb-4 mb-12">Alpukat Serut</h2>
              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                 <!-- Serut Original -->
+       
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/serutori.png" alt="Serut Original" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -500,7 +497,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 30.000</p>
                     </div>
                 </div>
-                <!-- Serut Milo -->
+           
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/serutmilo.png" alt="Serut Milo" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -509,7 +506,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 30.000</p>
                     </div>
                 </div>
-                <!-- Serut Oreo -->
+             
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/serutoreo.png" alt="Serut Oreo" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -518,7 +515,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 30.000</p>
                     </div>
                 </div>
-                <!-- Serut Keju -->
+            
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/serutkeju.png" alt="Serut Keju" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -527,7 +524,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 33.000</p>
                     </div>
                 </div>
-                <!-- Serut 2 Toping -->
+              
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/serut2toping.png" alt="Serut 2 Toping" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -536,7 +533,7 @@
                         <p class="mt-4 text-2xl font-bold text-yellow-600">Rp 33.000</p>
                     </div>
                 </div>
-                <!-- Serut 3 Toping -->
+             
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl flex flex-col text-center">
                     <img src="img/serut3toping.png" alt="Serut 3 Toping" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-6 flex flex-col flex-grow">
@@ -548,11 +545,11 @@
             </div>
         </div>
 
-        <!-- Kategori Topping -->
+     
         <div class="mt-20">
             <h2 class="text-4xl font-display font-bold text-center text-gray-800 border-b-2 border-yellow-500 pb-4 mb-12">Topping Pelengkap</h2>
             <div class="flex flex-wrap justify-center gap-8">
-                <!-- Topping Silky -->
+            
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl w-48 text-center group">
                     <img src="img/silky.png" alt="Topping Silky Pudding" class="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-4">
@@ -560,7 +557,7 @@
                         <p class="text-md font-bold text-yellow-600">+ Rp 5.000</p>
                     </div>
                 </div>
-                <!-- Topping Jelly -->
+             
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl w-48 text-center group">
                     <img src="img/jelly.png" alt="Topping Jelly" class="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-4">
@@ -568,7 +565,7 @@
                         <p class="text-md font-bold text-yellow-600">+ Rp 5.000</p>
                     </div>
                 </div>
-                <!-- Topping Oreo -->
+         
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl w-48 text-center group">
                     <img src="img/oreo.png" alt="Topping Oreo" class="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-4">
@@ -576,7 +573,7 @@
                         <p class="text-md font-bold text-yellow-600">+ Rp 5.000</p>
                     </div>
                 </div>
-                <!-- Topping Boba -->
+           
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl w-48 text-center group">
                     <img src="img/boba.png" alt="Topping Boba" class="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300">
                     <div class="p-4">
@@ -588,7 +585,7 @@
         </div>
     </main>
 
-    <!-- Footer -->
+
     <footer class="bg-white mt-16 border-t border-gray-200">
         <div class="container mx-auto px-6 py-8">
              <div class="flex justify-center mb-6 space-x-6">
@@ -602,7 +599,7 @@
         </div>
     </footer>
 
-    <!-- Link ke File JavaScript Eksternal -->
+
     <script src="script.js"></script>
 </body>
 </html>
